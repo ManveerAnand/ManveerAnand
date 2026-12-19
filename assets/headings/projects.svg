@@ -17,7 +17,7 @@
 </style>
 <circle class="ring" cx="10" cy="26" r="6" fill="none" stroke="#779dff" stroke-width="2"/>
 <circle cx="10" cy="26" r="5" fill="#779dff"/>
-<text class="mono" x="26" y="31" font-size="13" fill="#779dff">01</text>
+<text class="mono" x="26" y="31" font-size="13" fill="#779dff">02</text>
 <text x="54" y="35" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="28" font-weight="700" fill="url(#g)">Brightest stars</text>
 <text class="mono" x="790" y="32" font-size="12" text-anchor="end" fill="#93a6c4">// what I&#x27;ve shipped<tspan class="cur" fill="#c084fc">_</tspan></text>
 </svg>

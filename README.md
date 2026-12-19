@@ -14,13 +14,40 @@
 
 ---
 
+<h2><img src="./assets/headings/spotlight.svg" width="100%" alt="Project Spotlight" /></h2>
+
+<div align="center">
+
+<a href="https://github.com/ManveerAnand/asha-didi"><img src="https://raw.githubusercontent.com/ManveerAnand/asha-didi/main/brand/readme-banner.png" width="100%" alt="ASHA Didi: Visit boliye. Hisaab rakhiye. A voice-first register for India's ASHA health workers." /></a>
+
+<p><b>ASHA Didi</b> · a voice assistant for India's ASHA health workers. She speaks a home visit in Hindi, Hinglish or Bhojpuri; Didi fills the register, reads it back, flags danger signs for a PHC referral from 44 fixed clinical rules, and tracks the NHM incentives she has earned. Works offline.</p>
+
+<table>
+<tr>
+<td align="center" width="33%"><img src="https://raw.githubusercontent.com/ManveerAnand/asha-didi/main/docs/screenshots/orb-live.png" width="200" alt="Orb mode: the visit becomes cards while the ASHA speaks" /><br><sub><b>Speak the visit</b></sub></td>
+<td align="center" width="33%"><img src="https://raw.githubusercontent.com/ManveerAnand/asha-didi/main/docs/screenshots/danger-alert.png" width="200" alt="Danger visit: Didi says take her to the PHC today" /><br><sub><b>Danger sign, said out loud</b></sub></td>
+<td align="center" width="33%"><img src="https://raw.githubusercontent.com/ManveerAnand/asha-didi/main/docs/screenshots/hisaab.png" width="200" alt="Mera hisaab: earned, approved, and money held up" /><br><sub><b>Where the money is stuck</b></sub></td>
+</tr>
+</table>
+
+<a href="https://asha.foldback.tech"><img src="https://img.shields.io/badge/▶_Try_the_web_app-fcca1b?style=for-the-badge&labelColor=080c18" alt="Try the web app" /></a>
+<a href="https://youtu.be/gLcjyfe-vo0"><img src="https://img.shields.io/badge/Demo_video-ff7a90?style=for-the-badge&logo=youtube&logoColor=080c18" alt="Demo video" /></a>
+<a href="https://github.com/ManveerAnand/asha-didi/releases/latest"><img src="https://img.shields.io/badge/Android_app-8ed345?style=for-the-badge&logo=android&logoColor=080c18" alt="Download for Android" /></a>
+<a href="https://github.com/ManveerAnand/asha-didi"><img src="https://img.shields.io/badge/Source-c084fc?style=for-the-badge&logo=github&logoColor=080c18" alt="Source on GitHub" /></a>
+
+<sub>Built for <i>India Runs on Voice</i> (Scaler × Wispr Flow), Healthcare track · React, FastAPI, Sarvam AI, Gemini</sub>
+
+</div>
+
+---
+
 <h2><img src="./assets/headings/projects.svg" width="100%" alt="Brightest stars" /></h2>
 
 <div align="center">
 
 <a href="https://github.com/ManveerAnand/VoiceLink" title="Open VoiceLink. The ring shows its language mix."><img src="https://raw.githubusercontent.com/ManveerAnand/ManveerAnand/output/card-voicelink.svg" width="49%" alt="VoiceLink" /></a>
 <a href="https://github.com/ManveerAnand/BOLBOT" title="Open BOLBOT. The ring shows its language mix."><img src="https://raw.githubusercontent.com/ManveerAnand/ManveerAnand/output/card-bolbot.svg" width="49%" alt="BOLBOT" /></a>
-<a href="https://github.com/ManveerAnand/india-river-atlas" title="Open India River Atlas. The ring shows its language mix."><img src="https://raw.githubusercontent.com/ManveerAnand/ManveerAnand/output/card-river-atlas.svg" width="49%" alt="India River Atlas" /></a>
+<a href="https://github.com/ManveerAnand/asha-didi" title="Open ASHA Didi. The ring shows its language mix."><img src="https://raw.githubusercontent.com/ManveerAnand/ManveerAnand/output/card-asha-didi.svg" width="49%" alt="ASHA Didi" /></a>
 <a href="https://github.com/ManveerAnand/articulate3D" title="Open articulate3D. The ring shows its language mix."><img src="https://raw.githubusercontent.com/ManveerAnand/ManveerAnand/output/card-articulate3d.svg" width="49%" alt="articulate3D" /></a>
 
 <a href="https://github.com/ManveerAnand?tab=repositories">
@@ -110,8 +137,6 @@
 <img src="https://www.gitskins.com/api/readme-reference/activity-graph?username=manveeranand&theme=github-dark" width="100%" alt="Contributions over the last 91 days" />
 
 <img src="https://www.gitskins.com/api/readme-reference/contribution-calendar?username=manveeranand&theme=github-dark" width="100%" alt="Contribution calendar for the last year" />
-
-<img src="https://www.gitskins.com/api/readme-reference/character-calendar?username=manveeranand&theme=github-dark&motion=subtle" width="100%" alt="Animated contribution activity" />
 
 </div>
 

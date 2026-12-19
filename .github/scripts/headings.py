@@ -7,6 +7,7 @@ from html import escape
 
 # (file, title, note on the right, two palette colours the title cycles through)
 HEADINGS = [
+    ("spotlight", "Project Spotlight", "latest build", "fcca1b", "5eead4"),
     ("projects", "Brightest stars", "what I've shipped", "779dff", "c084fc"),
     ("stack", "Tech Stack", "what I build with", "5eead4", "8ed345"),
     ("stats", "GitHub Stats", "live from GitHub", "fcca1b", "ff7a90"),

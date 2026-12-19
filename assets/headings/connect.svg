@@ -17,7 +17,7 @@
 </style>
 <circle class="ring" cx="10" cy="26" r="6" fill="none" stroke="#c084fc" stroke-width="2"/>
 <circle cx="10" cy="26" r="5" fill="#c084fc"/>
-<text class="mono" x="26" y="31" font-size="13" fill="#c084fc">05</text>
+<text class="mono" x="26" y="31" font-size="13" fill="#c084fc">06</text>
 <text x="54" y="35" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="28" font-weight="700" fill="url(#g)">Connect</text>
 <text class="mono" x="790" y="32" font-size="12" text-anchor="end" fill="#93a6c4">// say hi<tspan class="cur" fill="#5eead4">_</tspan></text>
 </svg>

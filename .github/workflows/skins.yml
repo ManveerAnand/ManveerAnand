@@ -19,6 +19,15 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      # Start from what is published, so images GitSkins now paywalls keep their last good copy.
+      - uses: actions/checkout@v4
+        with:
+          ref: output
+          path: dist
+
+      - name: Keep only the GitSkins copies
+        run: find dist -mindepth 1 -maxdepth 1 ! -name hero.svg ! -name galaxy.svg -exec rm -rf {} +
+
       - name: Fetch and clean images
         run: bash .github/scripts/skins.sh dist
 

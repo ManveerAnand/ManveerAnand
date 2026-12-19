@@ -8,10 +8,7 @@ GITHUB_TOKEN is optional locally; without it the commit count is left out.
 import base64
 import json
 import os
-import re
 import sys
-import time
-import urllib.parse
 import urllib.request
 from html import escape
 
@@ -34,7 +31,7 @@ TILES = [
 
 def get(url, data=None):
     headers = {"User-Agent": "profile-readme-tiles"}
-    # Only GitHub gets the token; the logo requests go to gitskins.com.
+    # Only GitHub gets the token; the logo requests go to jsDelivr.
     if TOKEN and url.startswith("https://api.github.com/"):
         headers["Authorization"] = f"Bearer {TOKEN}"
     req = urllib.request.Request(url, data=data, headers=headers)
@@ -62,14 +59,16 @@ def stats():
     return share, {"commits": commits, "repos": len(repos)}
 
 
-def logo(name):
-    url = ("https://www.gitskins.com/api/readme-reference/technology-stack?username=manveeranand"
-           f"&theme=midnight&logos={urllib.parse.quote(name)}&v={int(time.time())}")
-    svg = get(url).decode()
-    m = re.search(r'<image href="(data:image/[^"]+)"', svg)
-    if not m:
-        raise SystemExit(f"no logo found for {name}")
-    return m.group(1)
+DEVICON = {"cpp": "cplusplus", "node-js": "nodejs"}
+
+
+def logo(file):
+    """Devicon (MIT) logo as a data URI; near-black logos are recoloured for the dark tile."""
+    name = DEVICON.get(file, file)
+    svg = get(f"https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/{name}/{name}-original.svg").decode()
+    for dark in ("#181616", "#293138"):
+        svg = svg.replace(dark, "#edf4ff")
+    return "data:image/svg+xml;base64," + base64.b64encode(svg.encode()).decode()
 
 
 def tile(i, logo_href, label, color, value, text, where):
@@ -116,7 +115,7 @@ def main():
             text = f"{value * 100:.0f}% of my code"
         else:
             text = "runtime"
-        svg = tile(i, logo(name), name, color, value, text, where)
+        svg = tile(i, logo(file), name, color, value, text, where)
         with open(os.path.join(out, f"tile-{file}.svg"), "w", encoding="utf-8") as f:
             f.write(svg)
         print(f"tile-{file}.svg  {text} | {where}".encode("ascii", "replace").decode())

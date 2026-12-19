@@ -17,7 +17,7 @@
 </style>
 <circle class="ring" cx="10" cy="26" r="6" fill="none" stroke="#fcca1b" stroke-width="2"/>
 <circle cx="10" cy="26" r="5" fill="#fcca1b"/>
-<text class="mono" x="26" y="31" font-size="13" fill="#fcca1b">03</text>
+<text class="mono" x="26" y="31" font-size="13" fill="#fcca1b">04</text>
 <text x="54" y="35" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="28" font-weight="700" fill="url(#g)">GitHub Stats</text>
 <text class="mono" x="790" y="32" font-size="12" text-anchor="end" fill="#93a6c4">// live from GitHub<tspan class="cur" fill="#ff7a90">_</tspan></text>
 </svg>
