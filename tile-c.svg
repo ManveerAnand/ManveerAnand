@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="112" viewBox="0 0 120 112" role="img">
+<title>C: 4% of my code, ↗ multiserver</title>
+<style>
+.glow{animation:glow 3s ease-in-out 0.70s infinite}
+.logo{animation:bob 3s ease-in-out 0.70s infinite}
+.fill{transform-box:fill-box;transform-origin:left;animation:grow 1.4s ease-out 0.70s both}
+@keyframes glow{0%,100%{stroke-opacity:.55}50%{stroke-opacity:1}}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){.glow,.logo,.fill{animation:none}}
+text{font-family:'JetBrains Mono',ui-monospace,Consolas,monospace;text-anchor:middle}
+</style>
+<rect x="1" y="1" width="118" height="110" rx="12" fill="#0f1424"/>
+<rect class="glow" x="1" y="1" width="118" height="110" rx="12" fill="none" stroke="#5eead4" stroke-width="2"/>
+<g class="logo"><image href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4Ij48cGF0aCBmaWxsPSIjNjU5QUQzIiBkPSJNMTE1LjQgMzAuN0w2Ny4xIDIuOWMtLjgtLjUtMS45LS43LTMuMS0uNy0xLjIgMC0yLjMuMy0zLjEuN2wtNDggMjcuOWMtMS43IDEtMi45IDMuNS0yLjkgNS40djU1LjdjMCAxLjEuMiAyLjQgMSAzLjVsMTA2LjgtNjJjLS42LTEuMi0xLjUtMi4xLTIuNC0yLjd6Ii8+PHBhdGggZmlsbD0iIzAzNTk5QyIgZD0iTTEwLjcgOTUuM2MuNS44IDEuMiAxLjUgMS45IDEuOWw0OC4yIDI3LjljLjguNSAxLjkuNyAzLjEuNyAxLjIgMCAyLjMtLjMgMy4xLS43bDQ4LTI3LjljMS43LTEgMi45LTMuNSAyLjktNS40VjM2LjFjMC0uOS0uMS0xLjktLjYtMi44bC0xMDYuNiA2MnoiLz48cGF0aCBmaWxsPSIjZmZmIiBkPSJNODUuMyA3Ni4xQzgxLjEgODMuNSA3My4xIDg4LjUgNjQgODguNWMtMTMuNSAwLTI0LjUtMTEtMjQuNS0yNC41czExLTI0LjUgMjQuNS0yNC41YzkuMSAwIDE3LjEgNSAyMS4zIDEyLjVsMTMtNy41Yy02LjgtMTEuOS0xOS42LTIwLTM0LjMtMjAtMjEuOCAwLTM5LjUgMTcuNy0zOS41IDM5LjVzMTcuNyAzOS41IDM5LjUgMzkuNWMxNC42IDAgMjcuNC04IDM0LjItMTkuOGwtMTIuOS03LjZ6Ii8+PC9zdmc+" x="40" y="10" width="40" height="40" preserveAspectRatio="xMidYMid meet"/></g>
+<text x="60" y="66" font-size="12" font-weight="700" fill="#edf4ff">C</text>
+<text x="60" y="80" font-size="9" fill="#5eead4">4% of my code</text>
+<rect x="12" y="86" width="96" height="5" rx="2.5" fill="#1a2238"/><rect class="fill" x="12" y="86" width="4.0" height="5" rx="2.5" fill="#5eead4"/>
+<text x="60" y="104" font-size="8.5" fill="#93a6c4">↗ multiserver</text>
+</svg>

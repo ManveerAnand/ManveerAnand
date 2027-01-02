@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="112" viewBox="0 0 120 112" role="img">
+<title>Bash: 0% of my code, ↗ multiserver</title>
+<style>
+.glow{animation:glow 3s ease-in-out 1.75s infinite}
+.logo{animation:bob 3s ease-in-out 1.75s infinite}
+.fill{transform-box:fill-box;transform-origin:left;animation:grow 1.4s ease-out 1.75s both}
+@keyframes glow{0%,100%{stroke-opacity:.55}50%{stroke-opacity:1}}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){.glow,.logo,.fill{animation:none}}
+text{font-family:'JetBrains Mono',ui-monospace,Consolas,monospace;text-anchor:middle}
+</style>
+<rect x="1" y="1" width="118" height="110" rx="12" fill="#0f1424"/>
+<rect class="glow" x="1" y="1" width="118" height="110" rx="12" fill="none" stroke="#ff7a90" stroke-width="2"/>
+<g class="logo"><image href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4Ij48cGF0aCBmaWxsPSJub25lIiBkPSJNNC4yNCA0LjI0aDExOS41M3YxMTkuNTNINC4yNHoiLz48cGF0aCBmaWxsPSIjZWRmNGZmIiBkPSJNMTA5LjAxIDI4LjY0TDcxLjI4IDYuMjRjLTIuMjUtMS4zMy00Ljc3LTItNy4yOC0ycy01LjAzLjY3LTcuMjggMi4wMWwtMzcuNzQgMjIuNGMtNC41IDIuNjctNy4yOCA3LjYxLTcuMjggMTIuOTZ2NDQuOGMwIDUuMzUgMi43NyAxMC4yOSA3LjI4IDEyLjk2bDM3LjczIDIyLjRjMi4yNSAxLjM0IDQuNzYgMiA3LjI4IDIgMi41MSAwIDUuMDMtLjY3IDcuMjgtMmwzNy43NC0yMi40YzQuNS0yLjY3IDcuMjgtNy42MiA3LjI4LTEyLjk2VjQxLjZjMC01LjM0LTIuNzctMTAuMjktNy4yOC0xMi45NnpNNzkuNzkgOTguNTlsLjA2IDMuMjJjMCAuMzktLjI1LjgzLS41NS45OWwtMS45MSAxLjFjLS4zLjE1LS41Ni0uMDMtLjU2LS40MmwtLjAzLTMuMTdjLTEuNjMuNjgtMy4yOS44NC00LjM0LjQyLS4yLS4wOC0uMjktLjM3LS4yMS0uNzFsLjY5LTIuOTFjLjA2LS4yMy4xOC0uNDYuMzQtLjYuMDYtLjA2LjEyLS4xLjE4LS4xMy4xMS0uMDYuMjItLjA3LjMxLS4wMyAxLjE0LjM4IDIuNTkuMiAzLjk5LS41IDEuNzgtLjkgMi45Ny0yLjcyIDIuOTUtNC41Mi0uMDItMS42NC0uOS0yLjMxLTMuMDUtMi4zMy0yLjc0LjAxLTUuMy0uNTMtNS4zNC00LjU3LS4wMy0zLjMyIDEuNjktNi43OCA0LjQzLTguOTZsLS4wMy0zLjI1YzAtLjQuMjQtLjg0LjU1LTFsMS44NS0xLjE4Yy4zLS4xNS41Ni4wNC41Ni40M2wuMDMgMy4yNWMxLjM2LS41NCAyLjU0LS42OSAzLjYxLS40NC4yMy4wNi4zNC4zOC4yNC43NWwtLjcyIDIuODhjLS4wNi4yMi0uMTguNDQtLjMzLjU4YS43Ny43NyAwIDAxLS4xOS4xNGMtLjEuMDUtLjE5LjA2LS4yOC4wNS0uNDktLjExLTEuNjUtLjM2LTMuNDguNTYtMS45Mi45Ny0yLjU5IDIuNjQtMi41OCAzLjg4LjAyIDEuNDguNzcgMS45MyAzLjM5IDEuOTcgMy40OS4wNiA0Ljk5IDEuNTggNS4wMyA1LjA5LjA1IDMuNDQtMS43OSA3LjE1LTQuNjEgOS40MXptMjYuMzQtNjAuNWwtMzUuNyAyMi4wNWMtNC40NSAyLjYtNy43MyA1LjUyLTcuNzQgMTAuODl2NDMuOTljMCAzLjIxIDEuMyA1LjI5IDMuMjkgNS45LS42NS4xMS0xLjMyLjE5LTEuOTguMTktMi4wOSAwLTQuMTUtLjU3LTUuOTYtMS42NGwtMzcuNzMtMjIuNGMtMy42OS0yLjE5LTUuOTgtNi4yOC01Ljk4LTEwLjY3VjQxLjZjMC00LjM5IDIuMjktOC40OCA1Ljk4LTEwLjY3bDM3Ljc0LTIyLjRjMS44MS0xLjA3IDMuODctMS42NCA1Ljk2LTEuNjRzNC4xNS41NyA1Ljk2IDEuNjRsMzcuNzQgMjIuNGMzLjExIDEuODUgNS4yMSA1LjA0IDUuOCA4LjYzLTEuMjctMi42Ny00LjA5LTMuMzktNy4zOC0xLjQ3eiIvPjxwYXRoIGZpbGw9IiM0RkE4NDciIGQ9Ik05OS4xMiA5MC43M2wtOS40IDUuNjJjLS4yNS4xNS0uNDMuMzEtLjQzLjYxdjIuNDZjMCAuMy4yLjQzLjQ1LjI4bDkuNTQtNS44Yy4yNS0uMTUuMjktLjQyLjI5LS43MnYtMi4xN2MwLS4zLS4yLS40Mi0uNDUtLjI4eiIvPjwvc3ZnPg==" x="40" y="10" width="40" height="40" preserveAspectRatio="xMidYMid meet"/></g>
+<text x="60" y="66" font-size="12" font-weight="700" fill="#edf4ff">Bash</text>
+<text x="60" y="80" font-size="9" fill="#ff7a90">0% of my code</text>
+<rect x="12" y="86" width="96" height="5" rx="2.5" fill="#1a2238"/><rect class="fill" x="12" y="86" width="4.0" height="5" rx="2.5" fill="#ff7a90"/>
+<text x="60" y="104" font-size="8.5" fill="#93a6c4">↗ multiserver</text>
+</svg>
